@@ -2,6 +2,6 @@
 
 ### Installation
 
-**Q. Local gulp not found**
+**Q. Error: Local gulp not found**
 
-**A.** Run `npm install -g gulp` will make gulp availably globally 
+**A.** Run `npm install -g gulp` will make gulp available globally
