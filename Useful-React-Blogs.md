@@ -12,6 +12,9 @@ Performance:
 Immutable.js
 * http://code.hootsuite.com/super-charging-react-with-immutablejs/
 
+Flux:
+* http://stackoverflow.com/questions/27109652/why-do-flux-architecture-examples-use-constants-for-action-types-instead-of-stri
+
 Redux:
 * https://blog.andyet.com/2015/08/06/what-the-flux-lets-redux
 * https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6#.d6sofqhoy
@@ -20,9 +23,6 @@ Redux:
 * https://github.com/rackt/redux/issues/37
 * https://github.com/rackt/redux/issues/350
 * http://stackoverflow.com/questions/32968016/how-to-dynamically-load-reducers-for-code-splitting-in-a-redux-application
-
-Flux:
-* http://stackoverflow.com/questions/27109652/why-do-flux-architecture-examples-use-constants-for-action-types-instead-of-stri
 
 JSX:
 *  https://medium.com/@housecor/react-s-jsx-the-other-side-of-the-coin-2ace7ab62b98#.cyn8ft4go
