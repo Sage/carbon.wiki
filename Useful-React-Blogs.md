@@ -9,7 +9,7 @@ BBC Case:
 Performance:
 * https://joreteg.com/blog/viability-of-js-frameworks-on-mobile
 
-Immutable.ks
+Immutable.js
 * http://code.hootsuite.com/super-charging-react-with-immutablejs/
 
 Redux:
