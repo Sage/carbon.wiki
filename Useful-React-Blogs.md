@@ -13,6 +13,7 @@ Immutable.js
 * http://code.hootsuite.com/super-charging-react-with-immutablejs/
 
 Flux:
+* https://code-cartoons.com/a-cartoon-guide-to-flux-6157355ab207#.w0246zg9u
 * http://stackoverflow.com/questions/27109652/why-do-flux-architecture-examples-use-constants-for-action-types-instead-of-stri
 
 Redux:
