@@ -1,4 +1,4 @@
-# Carbon FAQ's
+# Carbon FAQs
 
 ### Installation
 
