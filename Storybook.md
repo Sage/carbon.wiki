@@ -1,5 +1,5 @@
 ## Event methods should be named according to the convention:  
-`function handleChange(event) {...` or `const handleChange = (event) =>`
+`function handleChange(event) {...` or `const handleChange = (event) =`>
 
 ## For default values of knobs use defaultProps from component if it is available 
 
