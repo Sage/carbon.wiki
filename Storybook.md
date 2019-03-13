@@ -32,5 +32,5 @@ const handleChange = () => {}
 
 const handleChange = () => () => {}
 
-<SomeComponent onChange={ handleChange() }>```
+<SomeComponent onChange={ handleChange }>
 
