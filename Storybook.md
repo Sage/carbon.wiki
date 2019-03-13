@@ -18,3 +18,19 @@
     import myComponent from './myComponent.js'
     
     const myKnob = text('example text', myComponent.defaultProps.value)
+
+## Arrow functions
+
+```
+// Good
+
+const handleChange = () => {}
+
+<SomeComponent onChange={ () => handleChange() }>
+
+// Bad
+
+const handleChange = () => () => {}
+
+<SomeComponent onChange={ handleChange() }>```
+
