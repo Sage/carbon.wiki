@@ -61,3 +61,18 @@ import Select from './select.component';
 import Option from './option.component';
 export { Select, Option };
 ```
+
+# Action argument names
+
+Event:
+```js
+const handleChange = (ev) => {...}
+// or
+function handleChange(ev) {...}
+```
+Error:
+```js
+const handleError = (e) => {...}
+// or
+function handleError(e) {...}
+```
