@@ -2,26 +2,26 @@
 `function handleChange(event) {...` or `const handleChange = (event) =`>
 
 ## For default values of knobs use defaultProps from component if it is available 
-
-    // myComponent.js
+```js
+// myComponent.js
     
-    class myComponent extends React.Component {
-    ...
-    static defaultProps = {
-        value: 'primary'
-      }
-    ...
-    }
+class myComponent extends React.Component {
+  ...
+  static defaultProps = {
+    value: 'primary'
+}
+  ...
+}
     
-    // myComponent.stories.js
+// myComponent.stories.js
     
-    import myComponent from './myComponent.js'
+import myComponent from './myComponent.js'
     
-    const myKnob = text('example text', myComponent.defaultProps.value)
-
+const myKnob = text('example text', myComponent.defaultProps.value)
+```
 ## Arrow functions
 
-```
+```js
 // Good
 
 const handleChange = () => {}
