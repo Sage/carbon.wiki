@@ -76,3 +76,32 @@ const handleError = (e) => {...}
 // or
 function handleError(e) {...}
 ```
+
+# `if` statement
+_single-line_ and _multi-line_ are available for `if` statement till it not affect to readability of the code
+```js
+// good
+
+if (value) return
+
+// good
+
+if (value) {
+ return
+}
+
+// bad
+
+list.find(item => (item.key === true || item.foo === true || item.bar === true || item.qux === true)
+
+// the code above we should write like this
+const isGood = item => (
+  item.key === true ||
+  item.foo === true ||
+  item.bar === true ||
+  item.qux === true
+)
+
+list.find(isGood);
+
+```
