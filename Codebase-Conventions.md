@@ -92,16 +92,14 @@ if (value) {
 
 // bad
 
-list.find(item => (item.key === true || item.foo === true || item.bar === true || item.qux === true)
+ if (valWithReallyLongLine !== "comparison with really long line going on and on" || 
+otherValue === "somethingOther") return;
 
-// the code above we should write like this
-const isGood = item => (
-  item.key === true ||
-  item.foo === true ||
-  item.bar === true ||
-  item.qux === true
-)
+// good
 
-list.find(isGood);
+if (valWithReallyLongLine !== "comparison with really long line going on and on" || 
+otherValue === "somethingOther") {
+  return
+};
 
 ```
