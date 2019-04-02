@@ -80,3 +80,15 @@ styled.div`
   `}
 `
 ```
+
+## Palette
+
+Internally, we use a utility which takes a configuration of base colours and returns functions to add white and black to each of those bases.
+
+```
+const palette = generatePalette({ brilliantGreen: '00DC00' });
+
+palette.brilliantGreenShade(10);
+palette.brilliantGreenTint(15);
+```
+The palette is then used when configuring themes and widely-used colours throughout the library.
