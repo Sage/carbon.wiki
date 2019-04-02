@@ -81,7 +81,7 @@ styled.div`
 `
 ```
 
-## Palette
+## The Palette
 
 Internally, we use a utility which takes a configuration of base colours and returns functions to add white and black to each of those bases.
 
