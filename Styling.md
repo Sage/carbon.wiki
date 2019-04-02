@@ -92,3 +92,18 @@ palette.brilliantGreenShade(10);
 palette.brilliantGreenTint(15);
 ```
 The palette is then used when configuring themes and widely-used colours throughout the library.
+
+## Testing Styles
+
+We use the [jest-styled-components](https://github.com/styled-components/jest-styled-components) library to assist with testing style rules.
+
+In short, `import 'jest-styled-components';` at the top of a test suite will allow the use of the `.hasStyleRule` matcher in your assertions. 
+
+Importing `jest-styled-components` also prevents styled-components from breaking snapshot tests.
+
+There is a [helper](https://github.com/Sage/carbon/blob/master/src/__spec_helper__/test-utils.js) available to allow entire objects of style configuration to be asserted against the style rules of the component. 
+
+```
+assertStyleMatch({ color: 'red', backgroundColor: '#fff' }, wrapper);
+```
+
