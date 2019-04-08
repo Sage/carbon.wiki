@@ -137,7 +137,7 @@ styled.div`
 
 Internally, we use a utility which takes a configuration of base colours and returns functions to add white and black to each of those bases.
 
-```
+```js
 const palette = generatePalette({ brilliantGreen: '00DC00' });
 
 palette.brilliantGreenShade(10);
@@ -155,7 +155,7 @@ Importing `jest-styled-components` also prevents styled-components from breaking
 
 There is a [helper](https://github.com/Sage/carbon/blob/master/src/__spec_helper__/test-utils.js) available to allow entire objects of style configuration to be asserted against the style rules of the component. 
 
-```
+```js
 assertStyleMatch({ color: 'red', backgroundColor: '#fff' }, wrapper);
 ```
 
