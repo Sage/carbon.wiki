@@ -1,5 +1,57 @@
 For component styling we use [styled-components](https://www.styled-components.com/).
 
+# Structure
+
+Styles in Carbon are divided across a number of objects, each managing a separate concern:
+
+* Themes
+* Common Styles
+* Local Styles
+
+### Themes
+
+The theme object contains any style rules that will change depending on the top level theme which is supplied to the `ThemeProvider`, provided by `styled-components`.
+
+### Common Styles
+
+Common styles are rules that are duplicated across different components and component groups.
+
+### Local Component Styles
+
+Styles which are closely associated with a single component, or a group of components within the same directory, should be stored locally. The logic for style rules which change based on component props / status will often fall into this category. 
+
+```js
+const stylesBySizeProp = ({ size }) => {
+  switch(size) {
+    case 'small': return css`// rules for small`;
+    case 'medium': return css`// rules for medium`;
+    case 'large': return css`// rules for large`;
+};
+
+const StyledComponent = styled.button`
+  ${ stylesBySizeProp }
+  // other style rules
+`;
+```
+
+## Classic Theme
+
+In order to maintain backwards compatibility with older style specs, developers may have to provide a way to override certain style rules which would not normally change between themes.
+
+This can be achieved by interpolating a function into the bottom of the template string literal:
+
+```js
+const overrideIfClassicTheme = ({ theme }) => theme.NAME === 'classic' && css`
+  // all styles which need to be overridden
+`;
+
+const MyComponent = styled.div`
+  // all normal rules
+
+  ${ overrideIfClassicTheme }
+`
+```
+
 # Composition
 
 Some components render with different styling if they are composed within another component. Where possible we recommend supplying those overrides to the governing component (normally this will be the parent).
