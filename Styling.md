@@ -16,7 +16,7 @@ The theme object contains any style rules that will change depending on the top 
 
 Common styles are rules that are duplicated across different components and component groups.
 
-### Local Component Styles
+### Local Styles
 
 Styles which are closely associated with a single component, or a group of components within the same directory, should be stored locally. The logic for style rules which change based on component props / status will often fall into this category. 
 
