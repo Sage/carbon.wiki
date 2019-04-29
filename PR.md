@@ -9,10 +9,10 @@ When your task is done you can open a pull request.
 
 ## Merge to master branch
 
-When the ticket has passed review (two approves and all conversations resolved), passed UX review and passed QA you can merge your branch to master branch.
+When the ticket has passed review (two approves and all conversations resolved), passed UX review and passed QA you can merge your branch into the master branch.
 
 ## Labels
 
-- `passed QA` - sets the tester
-- `passed UX review` - sets the UX
-- `passed review` - sets the second approver
+- `passed QA` - set by the tester
+- `passed UX review` - set by the UX reviewer
+- `passed review` - set by second approver
