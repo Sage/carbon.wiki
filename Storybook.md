@@ -1,4 +1,8 @@
-## Story checklist
+## Documentation
+Each component should have its own documentation folder containing:
+* info.js file - instructions how to use component with code examples
+* notes.md file - designer notes and related components 
+* index.js file - exporting info & notes
 
 ## Event methods should be named according to the convention:  
 `function handleChange(event) {...` or `const handleChange = (event) =`>
