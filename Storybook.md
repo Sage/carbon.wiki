@@ -1,9 +1,21 @@
 ## Documentation
 Each component should have its own documentation folder containing:
-1. info.js file - instructions how to use component 
-* to present code examples use `<StoryHeader>`, `<StoryCode>` and `<StoryCodeBlock>`
-2. notes.md file - designer notes and related components 
-3. index.js file - exporting info & notes
+* info.js file - instructions how to use component (use `<StoryHeader>`, `<StoryCode>` and `<StoryCodeBlock>` to present code examples)
+* notes.md file - designer notes and related components 
+* index.js file - exporting info & notes
+
+## Prop types
+* use propTables settings to present the props which are needed for the given story
+```js
+// myComponent.stories.js
+    
+    info: {
+      text: info,
+      propTables: [Textbox],
+      propTablesExclude: [Number, State],
+      excludedPropTypes: ['children', 'leftChildren', 'inputIcon']
+    }
+```
 
 ## Event methods should be named according to the convention:  
 `function handleChange(event) {...` or `const handleChange = (event) =`>
