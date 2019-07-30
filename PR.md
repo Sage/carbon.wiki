@@ -14,5 +14,5 @@ When the ticket has passed review (two approves and all conversations resolved),
 ## Labels
 
 - `passed QA` - set once QA testing has passed
-- `passed UX review` - set once UX review has passed
+- `passed UX QA review` - set once UX review has passed
 - `passed review` - set once PR has received at least two approving reviews
